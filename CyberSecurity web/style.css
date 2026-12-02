@@ -1,0 +1,196 @@
+:root {
+  --bg: #0b1220;
+  --surface: #162033;
+  --line: #2a3850;
+  --text: #e8edf5;
+  --muted: #a3b1c6;
+  --accent: #14b8a6;
+}
+
+/* Whole page */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: var(--text);
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(rgba(11, 18, 32, 0.88), rgba(11, 18, 32, 0.94)),
+    url("pictures/cover.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Text */
+h2 {
+  font-size: 2rem;
+  margin-top: 0;
+}
+
+h3 {
+  margin-top: 0;
+}
+
+p {
+  color: #cbd5e1;
+  max-width: 700px;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  padding: 15px 10%;
+  background-color: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+nav a {
+  color: var(--muted);
+  margin-left: 20px;
+}
+
+nav a:hover {
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* Sections */
+section {
+  padding: 60px 10%;
+  scroll-margin-top: 70px;
+  margin-bottom: 100px;
+}
+
+.hero {
+  padding: 110px 10%;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  max-width: 700px;
+  line-height: 1.15;
+}
+
+.light {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.call {
+  background-color: rgba(20, 184, 166, 0.12);
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  background-color: var(--accent);
+  color: black;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 8px;
+}
+
+.button:hover {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.white-button {
+  background-color: white;
+}
+
+/* Cards */
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 25px;
+  margin: 20px 0;
+  max-width: 700px;
+}
+
+.light .card {
+  background-color: var(--bg);
+}
+
+/* FAQ */
+.faq-item {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  max-width: 700px;
+}
+
+/* Lists */
+ul {
+  max-width: 700px;
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  border-left: 3px solid var(--accent);
+  padding-left: 15px;
+  margin-bottom: 15px;
+  color: #cbd5e1;
+}
+
+li strong {
+  display: block;
+  color: var(--text);
+}
+
+/* Footer */
+footer {
+  padding: 40px 10%;
+  border-top: 1px solid var(--line);
+  background-color: var(--bg);
+}
+
+footer a {
+  color: var(--muted);
+  margin-right: 20px;
+}
+
+/* Phones */
+@media (max-width: 600px) {
+  section {
+    padding: 40px 20px;
+  }
+
+  header {
+    padding: 15px 20px;
+  }
+
+  .hero h2 {
+    font-size: 2.2rem;
+  }
+}
